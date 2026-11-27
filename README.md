@@ -1,2 +1,2 @@
-# png_11B
-Trenešanās
+Mani sauc Samanta.
+man ir 17 gadi 
